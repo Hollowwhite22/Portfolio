@@ -11,7 +11,7 @@ SITE = {
     "headline":"Software that just works.",
     "intro":"Your ideas built right...",
     "email":"joshuagodwin678@gmail.com",
-    "url": "https://hollowwhite22.github.io/Portfolio/",
+    "url": "https://hollowwhite22.github.io/Portfolio",
 }
 
 PROJECTS = [
