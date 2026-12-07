@@ -11,12 +11,12 @@ SITE = {
     "headline":"Software that just works.",
     "intro":"Your ideas built right...",
     "email":"joshuagodwin678@gmail.com",
-    "url": "https://YOURUSERNAME.github.io/YOURREPO",
+    "url": "https://hollowwhite22.github.io/Portfolio/",
 }
 
 PROJECTS = [
-    {"name": "trocavo", "type": "Software Review & Discovery Site", "result": "AI Tools Directory", "stack": "Django, PostgreSQL, Pillow", "image": "trocavo.webp", "bg": "#14213d", "fg": "#ffffff", "url": "#"},
-    {"name": "Hollowwhite Labs", "type": "Portfolio Website", "result": "Website Showcase", "stack": "Flask", "image": "hollowwhite-labs.webp", "bg":"#14213d", "fg": "#ffffff", "url": "#"},
+    {"name": "trocavo", "type": "Software Review & Discovery Site", "result": "AI Tools Directory", "stack": "Django, PostgreSQL, Pillow", "image": "trocavo.webp", "bg": "#14213d", "fg": "#ffffff", "url": "https://www.trocavo.com/"},
+    {"name": "Hollowwhite Labs", "type": "Portfolio Website", "result": "Website Showcase", "stack": "Flask", "image": "hollowwhite-labs.webp", "bg":"#14213d", "fg": "#ffffff", "url": "https://hollowwhite22.github.io/Portfolio/"},
 ]
 
 SERVICES = [
