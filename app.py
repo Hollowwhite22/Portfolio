@@ -9,7 +9,7 @@ app = Flask(__name__)
 SITE = {
     "name":"Hollowwhite Labs",
     "headline":"Software that just works.",
-    "intro":"Your ideas built right...",
+    "intro":"Your ideas built right... We design and build websites, web apps, mobile applications and online stores for businesses and startups.",
     "email":"joshuagodwin678@gmail.com",
     "url": "https://hollowwhite22.github.io/Portfolio",
 }
