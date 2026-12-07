@@ -15,8 +15,8 @@ SITE = {
 }
 
 PROJECTS = [
-    {"name": "trocavo", "type": "Software Review & Discovery Site", "result": "AI Tools Directory", "stack": "Django, PostgreSQL, Pillow", "image": "trocavo.webp", "bg": "#14213d", "fg": "#ffffff", "url": "https://www.trocavo.com/"},
-    {"name": "Hollowwhite Labs", "type": "Portfolio Website", "result": "Website Showcase", "stack": "Flask", "image": "hollowwhite-labs.webp", "bg":"#14213d", "fg": "#ffffff", "url": "https://hollowwhite22.github.io/Portfolio/"},
+    {"name": "trocavo", "type": "Software Review & Discovery Site", "result": "AI Tools Directory", "stack": "Django, PostgreSQL, Pillow", "image": "trocavo.webp", "bg": "#14213d", "fg": "#ffffff", "url": "https://www.trocavo.com"},
+    {"name": "Hollowwhite Labs", "type": "Portfolio Website", "result": "Website Showcase", "stack": "Flask", "image": "hollowwhite-labs.webp", "bg":"#14213d", "fg": "#ffffff", "url": "https://hollowwhite22.github.io/Portfolio"},
 ]
 
 SERVICES = [
