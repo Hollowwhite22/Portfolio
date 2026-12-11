@@ -11,7 +11,7 @@ problems = 0
 
 for page in docs.glob("*.html"):
     html = page.read_text(encoding="utf-8")
-    for link in re.findall(r'(?:src|href)="([^"]+)"', html):
+    for link in re.findall(r'(?:src|href|srcset)="([^"]+)"', html):
         if link.startswith(("http", "#", "mailto:", "data:")):
             continue
         target = (page.parent / link.split("#")[0].split("?")[0]).resolve()

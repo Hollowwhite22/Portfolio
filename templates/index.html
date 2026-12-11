@@ -6,10 +6,17 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>{{ site.name }} | Web &amp; App Development Studio</title>
         <meta name="description" content="{{ site.intro }}">
-        <script>document.documentElement.classList.add('js')</script>
+        <script>
+        (function(){
+            var t=null;
+            try{t=localStorage.getItem('theme')}catch(e){}
+            if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+            document.documentElement.dataset.theme=t;
+            document.documentElement.classList.add('js');
+        })();
+        </script>
         <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2314213d'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>H</text></svg>">
-        <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
-        <meta name="theme-color" content="#0d1424" media="(prefers-color-scheme: dark)">
+        <meta name="theme-color" content="#f7f8fa">
         <meta property="og:type" content="website">
         <meta property="og:site_name" content="{{ site.name }}">
         <meta property="og:title" content="{{ site.name }} | Web &amp; App Development Studio">
@@ -30,7 +37,8 @@
     <body>
         <header class="nav">
             <a class="logo" href="#top">
-                <img src="{{ url_for('static', filename='images/logo1.png') }}" alt="Hollowwhite Labs">
+                <img class="logo-light" src="{{ url_for('static', filename='images/logo1.png') }}" alt="">
+                <img class="logo-dark" src="{{ url_for('static', filename='images/logo1-dark.png') }}" alt="">
             </a>
             <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
                 <span></span><span></span><span></span>
@@ -39,6 +47,10 @@
                 <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a>
                 <a class="btn small" href="#contact">Get a quote</a>
             </nav>
+            <button class="theme-btn" type="button" aria-label="Switch to dark mode">
+                <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
         </header>
         <main id="top">
             <section class="hero">
@@ -91,9 +103,7 @@
                 <div class="services">
                     {% for title, text, icon in services %}
                     <div class="service reveal" style="transition-delay:{{ loop.index0 * 80 }}ms">
-                        <div class="icon-wrap">
-                            <img src="{{ url_for('static', filename='images/icons/' ~ icon ~ '.svg') }}" alt="">
-                        </div>
+                        <div class="icon-wrap">{% include 'icons/' ~ icon ~ '.svg' %}</div>
                         <h3>{{ title }}</h3>
                         <p>{{ text }}</p>
                     </div>
